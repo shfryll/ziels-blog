@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ziel's virtual diary</title>
+
+  <link rel="stylesheet" href="css.css">
+
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <div class="navtab">
+
+    <button onclick="showPage('home')">home</button>
+
+    <button onclick="showPage('diary')">diary</button>
+
+    <button onclick="showPage('gallery')">gallery</button>
+
+    <button onclick="showPage('radio')">radio</button>
+
+  </div>
+
+  <!-- HOME PAGE -->
+
+  <section id="home" class="page active">
+
+    <div class="paper">
+
+      <div class="home-content">
+
+        <div class="home-text">
+
+          <h1>ziel's virtual diary ✿</h1>
+
+          <p>
+            made this for something to look back at ♡
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- DIARY PAGE -->
+
+  <section id="diary" class="page">
+
+    <div class="paper">
+
+      <h1>diary entries 🌸</h1>
+
+      <!-- MONTH BUTTONS -->
+
+      <div class="months">
+
+        <button onclick="showMonth('jan')">jan</button>
+
+        <button onclick="showMonth('feb')">feb</button>
+
+        <button onclick="showMonth('mar')">mar</button>
+
+        <button onclick="showMonth('apr')">apr</button>
+
+        <button onclick="showMonth('may')">may</button>
+
+        <button onclick="showMonth('jun')">jun</button>
+
+        <button onclick="showMonth('jul')">jul</button>
+
+        <button onclick="showMonth('aug')">aug</button>
+
+        <button onclick="showMonth('sep')">sep</button>
+
+        <button onclick="showMonth('oct')">oct</button>
+
+        <button onclick="showMonth('nov')">nov</button>
+
+        <button onclick="showMonth('dec')">dec</button>
+
+      </div>
+
+      <!-- MONTH CONTENT -->
+
+      <div id="jan" class="month-content active-month">
+
+        <h2>january 🌷</h2>
+
+        <p>
+          add your january diary here ♡
+        </p>
+
+      </div>
+
+      <div id="feb" class="month-content">
+
+        <h2>february 💌</h2>
+
+        <p>
+          add your february diary here ♡
+        </p>
+
+      </div>
+
+      <div id="mar" class="month-content">
+
+        <h2>march 🌸</h2>
+
+        <p>
+          add your march diary here ♡
+        </p>
+
+      </div>
+
+      <div id="apr" class="month-content">
+
+        <h2>april 🐇</h2>
+
+      </div>
+
+      <div id="may" class="month-content">
+
+        <h2>may 🌼</h2>
+
+      </div>
+
+      <div id="jun" class="month-content">
+
+        <h2>june ☁️</h2>
+
+      </div>
+
+      <div id="jul" class="month-content">
+
+        <h2>july 🍓</h2>
+
+      </div>
+
+      <div id="aug" class="month-content">
+
+        <h2>august 🎀</h2>
+
+      </div>
+
+      <div id="sep" class="month-content">
+
+        <h2>september 🍂</h2>
+
+      </div>
+
+      <div id="oct" class="month-content">
+
+        <h2>october 🎃</h2>
+
+      </div>
+
+      <div id="nov" class="month-content">
+
+        <h2>november 🕯️</h2>
+
+      </div>
+
+      <div id="dec" class="month-content">
+
+        <h2>december ❄️</h2>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- GALLERY PAGE -->
+
+  <section id="gallery" class="page">
+
+    <div class="paper">
+
+      <h1>photo gallery 📸</h1>
+
+    </div>
+
+  </section>
+
+  <script src="js.js"></script>
+
+</body>
+
+<!-- RADIO PAGE -->
+
+<section id="radio" class="page">
+
+  <div class="paper">
+
+    <h1>ziel's radio 🎧</h1>
+
+    <p>
+      songs will appear here once added from notion ♡
+    </p>
+
+    <!-- SONG CONTAINER -->
+
+    <div class="radio-container">
+
+      <div class="empty-radio">
+
+        <p>
+          no songs added yet 🌸
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</html>

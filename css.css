@@ -1,0 +1,546 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Quicksand:wght@400;600&display=swap');
+
+*{
+
+  margin:0;
+  padding:0;
+
+  box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+
+  background-image:url("background.jpeg");
+
+  background-size:cover;
+
+  background-position:center;
+
+  background-repeat:no-repeat;
+
+  background-attachment:fixed;
+
+  min-height:100vh;
+
+  font-family:'Quicksand', sans-serif;
+
+  overflow:hidden;
+
+  color:#7a5a67;
+  cursor:url("https://cur.cursors-4u.net/cursors/cur-9/cur817.cur"), auto;
+}
+
+/* NAVIGATION */
+
+/* NAVIGATION */
+
+.navtab{
+
+  width:100%;
+
+  height:170px;
+
+  background-image:url("header.jpg");
+
+  background-size:cover;
+
+  background-position:center;
+
+  background-repeat:no-repeat;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:flex-end;
+
+  gap:25px;
+
+  padding-bottom:20px;
+}
+/* NAV BUTTONS */
+
+.navtab button{
+
+  background:rgba(255,255,255,0.5);
+
+  backdrop-filter:blur(8px);
+
+  border:none;
+
+  padding:12px 30px;
+
+  border-radius:20px;
+
+  font-size:20px;
+
+  font-weight:bold;
+
+  color:#7a5a67;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.navtab button:hover{
+
+  background:white;
+
+  transform:translateY(-4px);
+}
+
+/* PAGES */
+
+.page{
+
+  display:none;
+
+  width:100%;
+
+  height:calc(100vh - 130px);
+
+  padding:45px;
+
+  animation:flip 0.5s ease;
+}
+
+.active{
+  display:block;
+}
+
+/* PAGE FLIP */
+
+@keyframes flip{
+
+  from{
+
+    opacity:0;
+
+    transform:translateX(40px) rotateY(10deg);
+  }
+
+  to{
+
+    opacity:1;
+
+    transform:translateX(0) rotateY(0);
+  }
+
+}
+
+/* PAPER */
+
+.paper{
+
+  width:100%;
+
+  height:100%;
+
+  overflow:auto;
+
+  background:rgba(255,255,255,0.55);
+
+  backdrop-filter:blur(15px);
+
+  border:1px solid rgba(255,255,255,0.3);
+
+  border-radius:35px;
+
+  padding:50px;
+
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+/* HOME */
+
+.home-paper{
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+}
+
+.home-content{
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  text-align:center;
+
+  height:100%;
+}
+
+/* PROFILE */
+
+.profile{
+
+  width:260px;
+
+  height:340px;
+
+  object-fit:cover;
+
+  border-radius:25px;
+
+  transform:rotate(-4deg);
+
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* HOME TEXT */
+
+.home-text h1{
+
+  font-family:'Playfair Display', serif;
+
+  font-size:65px;
+
+  color:#a87389;
+
+  margin-bottom:20px;
+}
+
+.home-text p{
+
+  font-size:24px;
+
+  max-width:450px;
+
+  line-height:1.8;
+}
+
+/* TITLES */
+
+h1{
+
+  font-family:'Playfair Display', serif;
+
+  font-size:55px;
+
+  color:#a87389;
+
+  margin-bottom:25px;
+}
+
+h2{
+
+  margin-top:20px;
+
+  margin-bottom:15px;
+
+  color:#b88398;
+}
+
+/* TEXT */
+
+p{
+
+  font-size:22px;
+
+  line-height:1.8;
+}
+
+/* MONTHS */
+
+.months{
+
+  display:flex;
+
+  flex-wrap:wrap;
+
+  gap:12px;
+
+  margin-top:25px;
+
+  margin-bottom:35px;
+}
+
+.months button{
+
+  border:none;
+
+  background:#ead6e2;
+
+  padding:10px 18px;
+
+  border-radius:15px;
+
+  cursor:pointer;
+
+  font-weight:bold;
+
+  color:#7a5a67;
+
+  transition:0.3s;
+}
+
+.months button:hover{
+
+  background:#f7e7ef;
+}
+
+/* MONTH CONTENT */
+
+.month-content{
+  display:none;
+}
+
+.active-month{
+  display:block;
+}
+
+/* GALLERY */
+
+.gallery-grid{
+
+  display:flex;
+
+  flex-wrap:wrap;
+
+  gap:25px;
+}
+
+.gallery-grid img{
+
+  width:230px;
+
+  height:230px;
+
+  object-fit:cover;
+
+  border-radius:25px;
+
+  transition:0.3s;
+}
+
+.gallery-grid img:hover{
+
+  transform:scale(1.05) rotate(2deg);
+}
+
+/* RADIO */
+
+.spotify-player{
+
+  margin-top:30px;
+}
+
+.song-list{
+
+  margin-top:35px;
+
+  background:rgba(255,255,255,0.5);
+
+  padding:25px;
+
+  border-radius:20px;
+}
+
+.song-list ul{
+
+  list-style:none;
+}
+
+.song-list li{
+
+  margin-bottom:12px;
+
+  font-size:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .navtab{
+
+    flex-wrap:wrap;
+
+    height:auto;
+
+    padding:20px;
+  }
+
+  .page{
+
+    height:auto;
+
+    overflow:auto;
+  }
+
+  .home-content{
+
+    flex-direction:column;
+
+    text-align:center;
+  }
+
+  .profile{
+
+    width:220px;
+
+    height:290px;
+  }
+
+  .home-text h1{
+    font-size:45px;
+  }
+
+  h1{
+    font-size:38px;
+  }
+
+  p{
+    font-size:18px;
+  }
+
+}
+/* RESPONSIVE */
+
+@media screen and (max-width: 768px){
+
+  body{
+
+    overflow:auto;
+  }
+
+  /* NAVBAR */
+
+  .navtab{
+
+    height:auto;
+
+    padding:20px;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+    background-size:cover;
+  }
+
+  .navtab button{
+
+    font-size:15px;
+
+    padding:10px 18px;
+  }
+
+  /* PAGE */
+
+  .page{
+
+    height:auto;
+
+    padding:20px;
+  }
+
+  .paper{
+
+    padding:25px;
+  }
+
+  /* HOME */
+
+  .home-content{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    gap:30px;
+  }
+
+  .profile{
+
+    width:180px;
+
+    height:240px;
+  }
+
+  .home-text h1{
+
+    font-size:38px;
+  }
+
+  .home-text p{
+
+    font-size:18px;
+  }
+
+  /* TITLES */
+
+  h1{
+
+    font-size:35px;
+  }
+
+  h2{
+
+    font-size:24px;
+  }
+
+  p{
+
+    font-size:17px;
+  }
+
+  /* MONTH BUTTONS */
+
+  .months{
+
+    gap:8px;
+  }
+
+  .months button{
+
+    padding:8px 14px;
+
+    font-size:14px;
+  }
+
+  /* GALLERY */
+
+  .gallery-grid{
+
+    justify-content:center;
+  }
+
+  .gallery-grid img{
+
+    width:140px;
+
+    height:140px;
+  }
+}
+/* RADIO */
+
+.radio-container{
+
+  margin-top:35px;
+}
+
+.empty-radio{
+
+  background:rgba(255,255,255,0.4);
+
+  padding:30px;
+
+  border-radius:25px;
+
+  text-align:center;
+}
+
+.empty-radio p{
+
+  font-size:22px;
+
+  color:#9c7186;
+}
